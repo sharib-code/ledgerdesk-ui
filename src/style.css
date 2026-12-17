@@ -1,0 +1,30 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #edf2ef; color: #123630; font: 16px/1.5 system-ui, sans-serif }
+main { max-width: 1020px; margin: auto; padding: 0 5% 48px }
+header, article { display: flex; align-items: center; gap: 16px; border-bottom: 1px solid #cedcd6; padding: 16px 0 }
+header strong { font-size: 21px; letter-spacing: -.8px }
+header b { color: #087965 }
+header form, article strong { margin-left: auto }
+small, time { display: block; font-size: 12px; letter-spacing: .05em; opacity: .8 }
+small { text-transform: uppercase; font-weight: 600 }
+h1, h2 { letter-spacing: -.05em; font-size: clamp(32px, 4vw, 44px); margin: 16px 0; overflow-wrap: anywhere }
+h3 { margin: 0 0 18px; font-size: 22px }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 20px }
+section { background: white; border: 1px solid #dae5df; padding: 26px; border-radius: 18px; margin-top: 16px; min-width: 0 }
+.login { max-width: 420px; margin: 10vh auto; padding: 38px }
+.balance { margin-top: 24px; background: #093d35; border-radius: 14px; padding: 20px; color: white }
+.balance h2 { margin: 0; color: #cdf89a }
+fieldset { margin: 0; padding: 0; border: none; min-width: 0 }
+label { display: block; font-size: 14px; font-weight: 600 }
+input, select, button { width: 100%; padding: 12px; border-radius: 9px; font: 16px system-ui }
+input, select { margin: 6px 0 18px; background: #fafcfb; border: 1px solid #b9cbc4; color: #123630 }
+button { background: #086454; border: none; color: white; font-weight: 600; cursor: pointer }
+button:hover { background: #104439 }
+button:disabled { opacity: .6 }
+[role=status] { font-weight: 600; margin-bottom: 0 }
+@media (max-width: 680px) {
+  .columns { display: block }
+  header small { display: none }
+  section, .login { padding: 18px }
+  article { flex-wrap: wrap }
+}
